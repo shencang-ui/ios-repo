@@ -2,6 +2,8 @@
 
 面向 Cydia 和 Sileo 的 APT 扁平软件源。`debs/` 存放成品包，根目录的 `Packages`、`Packages.gz` 和 `Release` 由包生成。`sileo-featured.json` 存放 Sileo 精选列表，`icons/` 存放图标。空源是合法状态，0 个包时也会生成空索引。
 
+源地址：<https://shencang-ui.github.io/ios-repo/>
+
 ## 使用方法
 
 在 Debian/Ubuntu 或 WSL 中准备工具：

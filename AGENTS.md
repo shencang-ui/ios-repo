@@ -2,6 +2,8 @@
 
 本仓库维护 Cydia 和 Sileo 使用的 APT 扁平源。将成品 `.deb` 和对应的索引放在静态站点的同一发布根下。
 
+发布地址：<https://shencang-ui.github.io/ios-repo/>
+
 ## 文件布局
 
 | 路径 | 用途 |
