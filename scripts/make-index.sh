@@ -1,0 +1,93 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export LC_ALL=C
+umask 022
+
+usage() {
+    printf '用法：%s [--check]\n默认生成索引文件。--check 核对现有索引。\n' "${0##*/}"
+}
+
+if [[ $# -eq 0 ]]; then
+    check=false
+elif [[ $# -eq 1 && $1 == --check ]]; then
+    check=true
+elif [[ $# -eq 1 && $1 == --help ]]; then
+    usage
+    exit 0
+else
+    usage >&2
+    exit 2
+fi
+
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
+source scripts/lib/deb.sh
+require_tools dpkg-deb dpkg dpkg-scanpackages apt-ftparchive gzip flock
+if "$check"; then
+    lock_debs -s debs
+else
+    lock_debs -x debs
+fi
+
+shopt -s nullglob dotglob
+packages=(debs/*.deb)
+
+# 固定扫描范围和 Filename 的相对路径，并在发布前备齐索引文件。
+work=$(mktemp -d "$PWD/.index.XXXXXX")
+trap 'rm -rf -- "$work"' EXIT
+mkdir -- "$work/debs"
+for deb in "${packages[@]}"; do
+    read_deb_metadata "$deb"
+    record_deb "$deb"
+    ln -s -- "$PWD/$deb" "$work/$deb"
+done
+(cd -- "$work" && dpkg-scanpackages --multiversion debs > Packages) \
+    || fail '生成 Packages 失败。'
+entries=$(awk '/^Filename: / { count++ } END { print count + 0 }' "$work/Packages")
+[[ $entries -eq ${#packages[@]} ]] \
+    || fail "Packages 包含 $entries 个条目，debs/ 中有 ${#packages[@]} 个 .deb。"
+
+if [[ ${#packages[@]} -eq 0 ]]; then
+    architectures='iphoneos-arm iphoneos-arm64 iphoneos-arm64e all'
+else
+    architectures=$(printf '%s\n' "${!catalog_architectures[@]}" | sort | paste -sd ' ' -)
+fi
+release_options=(
+    -o 'APT::FTPArchive::Release::Origin=越狱源'
+    -o 'APT::FTPArchive::Release::Label=越狱源'
+    -o 'APT::FTPArchive::Release::Suite=stable'
+    -o 'APT::FTPArchive::Release::Codename=stable'
+    -o 'APT::FTPArchive::Release::Components=main'
+    -o 'APT::FTPArchive::Release::Description=面向 Cydia 和 Sileo 的 iOS 软件源'
+    -o "APT::FTPArchive::Release::Architectures=$architectures"
+)
+
+if "$check"; then
+    for file in Packages Packages.gz Release; do
+        [[ -f "$file" ]] || fail "缺少 $file，请运行 scripts/make-index.sh。"
+    done
+    cmp -s -- Packages "$work/Packages" || fail 'Packages 与 debs/ 不一致，请重新生成索引。'
+    cp -- Packages.gz "$work/Packages.gz"
+    gzip -dc -- "$work/Packages.gz" | cmp -s -- "$work/Packages" - \
+        || fail 'Packages.gz 无法解压或解压内容与 Packages 不一致。'
+    release_date=$(sed -n 's/^Date: //p' Release)
+    [[ -n "$release_date" ]] || fail 'Release 缺少 Date 字段。'
+    release_options+=(-o "APT::FTPArchive::Release::Date=$release_date")
+else
+    gzip -n -c -- "$work/Packages" > "$work/Packages.gz" || fail '生成 Packages.gz 失败。'
+fi
+
+(cd -- "$work" && apt-ftparchive "${release_options[@]}" release . > Release.new) \
+    || fail '生成 Release 失败。'
+
+if "$check"; then
+    cmp -s -- Release "$work/Release.new" || fail 'Release 的元数据、索引大小或校验和不一致。'
+    printf '索引与 debs/ 一致。\n'
+else
+    for file in Packages Packages.gz Release; do
+        [[ ! -d "$file" ]] || fail "索引目标路径是目录：$file"
+    done
+    mv -f -- "$work/Packages" Packages
+    mv -f -- "$work/Packages.gz" Packages.gz
+    mv -f -- "$work/Release.new" Release
+    printf '已生成 Packages、Packages.gz 和 Release。\n'
+fi

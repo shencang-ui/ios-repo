@@ -1,0 +1,6 @@
+* text=auto eol=lf
+scripts/**/*.sh text eol=lf
+/Packages text eol=lf
+/Release text eol=lf
+/Packages.gz binary
+/debs/*.deb binary
