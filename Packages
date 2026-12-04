@@ -1,0 +1,57 @@
+Package: com.antigravity.liquidassfix
+Version: 1.3.2
+Architecture: iphoneos-arm64e
+Maintainer: Antigravity
+Installed-Size: 92
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.antigravity.liquidassfix_1.3.2_iphoneos-arm64e.deb
+Size: 10544
+MD5sum: 85680f673d6291af30459162a3c3d8d0
+SHA1: 50fd6b0197506025add31e1bc39212d5f2d843e2
+SHA256: 1c978e3dcda24094b88258b8a051118f66c909ddb2e3f1e557717cbfcb9dac9c
+Section: Tweaks
+Description: Companion fix for dylv.liquidass on iOS 17 (AOD clock lag/flash fix, Frame-0 instant iOS 17 Volume HUD liquid glass bypassing 30pt width gate, subtle AOD clock brightness without white digit edges; zero-Block, zero-CFString, zero-Class arm64e PAC safe)
+Author: Antigravity
+Name: LiquidAssFix
+
+Package: com.bazik1337.ios2627anims
+Version: 1.5.5-fix5
+Architecture: iphoneos-arm64e
+Maintainer: bazik1337
+Installed-Size: 308
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios27animsreborn, com.bazik.codexgenie27, com.bazik.genie27
+Replaces: com.bazik.codexgenie27
+Filename: debs/com.bazik1337.ios2627anims_1.5.5-fix5_iphoneos-arm64e.deb
+Size: 58064
+MD5sum: b0497b643a32e3b214bcb7be452f8ce5
+SHA1: b09c7f73d55e47cbc4b62d0f1a32418a5b5efa2f
+SHA256: 9db2d8f8385bf80eb4288b5690f28095799dc15efc83a44f38078cf3ebaa2bdf
+Section: Tweaks
+Homepage: https://t.me/ba31k_tweaks
+Description: iOS 27 app open/close animations with the genie effect, and the Notification Center icon fly-in.
+Author: bazik1337 (@bazik1337)
+Icon: https://repo.ba31k.com/CydiaIcon.png
+Name: iOS 27 Animations
+
+Package: com.bazik1337.ios27animsreborn
+Version: 1.0.0~beta2+pineapple4
+Architecture: iphoneos-arm64e
+Maintainer: bazik1337 <https://t.me/bazik1337>
+Installed-Size: 332
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/com.bazik1337.ios27animsreborn_1.0.0~beta2+pineapple4_iphoneos-arm64e.deb
+Size: 60600
+MD5sum: 69fc07a42c36b52819d9b5efcb159336
+SHA1: 549e2c60d7146856682314281feac2dc4a14d495
+SHA256: 4a41813628a252891e09aa2faeb065cf208f4467aad669f8086ad266c5ede7ba
+Section: Tweaks
+Homepage: https://t.me/ba31k_tweaks
+Description: Reborn beta: genie app transitions, widget animations and Notification Center.
+Author: bazik1337 <https://t.me/bazik1337>
+Depiction: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/
+Icon: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/icon.png
+Name: iOS 27 Animations Reborn
+Sileodepiction: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/depiction.json
+
