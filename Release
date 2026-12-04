@@ -1,10 +1,10 @@
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e all
 Codename: stable
 Components: main
-Date: Thu, 03 Dec 2026 10:22:54 +0000
+Date: Fri, 04 Dec 2026 08:31:21 +0000
 Description: 面向 Cydia 和 Sileo 的 iOS 软件源
-Label: 越狱源
-Origin: 越狱源
+Label: 深藏自用源
+Origin: 深藏自用源
 Suite: stable
 MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e                0 Packages

@@ -1,4 +1,4 @@
-# Cydia / Sileo 软件源
+# Cydia / Sileo 软件源（深藏自用源）
 
 本仓库维护 Cydia 和 Sileo 使用的 APT 扁平源。将成品 `.deb` 和对应的索引放在静态站点的同一发布根下。
 
@@ -11,6 +11,7 @@
 | `debs/` | 第一层存放成品 `.deb`，随发布快照提交 |
 | `Packages`、`Packages.gz` | 包元数据、相对下载路径、大小和校验和 |
 | `Release` | 源元数据，以及两个索引文件的大小和校验和 |
+| `CydiaIcon.png` | 源图标，512×512 PNG |
 | `sileo-featured.json` | Sileo 精选列表，初始值为 `[]` |
 | `icons/` | 精选条目等页面内容使用的图标 |
 

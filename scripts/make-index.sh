@@ -52,8 +52,8 @@ else
     architectures=$(printf '%s\n' "${!catalog_architectures[@]}" | sort | paste -sd ' ' -)
 fi
 release_options=(
-    -o 'APT::FTPArchive::Release::Origin=越狱源'
-    -o 'APT::FTPArchive::Release::Label=越狱源'
+    -o 'APT::FTPArchive::Release::Origin=深藏自用源'
+    -o 'APT::FTPArchive::Release::Label=深藏自用源'
     -o 'APT::FTPArchive::Release::Suite=stable'
     -o 'APT::FTPArchive::Release::Codename=stable'
     -o 'APT::FTPArchive::Release::Components=main'
