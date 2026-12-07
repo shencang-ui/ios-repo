@@ -1,1 +1,12 @@
-[]
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{320, 200}",
+  "itemCornerRadius": 12,
+  "banners": [
+    {
+      "url": "https://shencang-ui.github.io/ios-repo/banners/contact-banner.png",
+      "title": "",
+      "hideShadow": true
+    }
+  ]
+}
