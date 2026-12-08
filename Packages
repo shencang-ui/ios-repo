@@ -14,6 +14,22 @@ Description: Companion fix for NiceAperture + FloatingView + Crane: routes Dynam
 Author: Antigravity
 Name: ApertureFVFix
 
+Package: com.antigravity.aperturefvfix
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 88
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.antigravity.aperturefvfix_1.1.0_iphoneos-arm64e.deb
+Size: 7600
+MD5sum: b629fc5d014ef908139c7f8045c0bce2
+SHA1: 1f460a6adbdde681e273922faf80343b6f572e53
+SHA256: d78f7b88ab8d43a69ae48d7b70a6c61039e60b88d75d32205484002f39801a9e
+Section: Tweaks
+Description: 修复下滑通知针对容器的切换错误 以及修复nice灵动岛中 ——禁用灵动岛面容解锁失效问题
+Author: Aixb
+Name: ApertureFVFix
+
 Package: com.antigravity.liquidassbackboarddfix
 Version: 0.1.0
 Architecture: iphoneos-arm64e
