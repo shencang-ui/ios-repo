@@ -1,3 +1,19 @@
+Package: com.antigravity.aperturefvfix
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Antigravity
+Installed-Size: 88
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.antigravity.aperturefvfix_1.0.0_iphoneos-arm64e.deb
+Size: 6152
+MD5sum: b00b47b6cbb425b6af1b5198c4215585
+SHA1: f580b345c3ebc127a675face957ef95f2e0e941e
+SHA256: c9aa103233da988d050cf8539b99f0e92866b2273f41401e17c3640c35b4a13a
+Section: Tweaks
+Description: Companion fix for NiceAperture + FloatingView + Crane: routes Dynamic Island swipe-to-FloatingView through the authentic iOS notification action with ActivateSuspended so Crane switches to the notification's container before FloatingView attaches (zero-Block, zero-CFString, zero-Class arm64e PAC safe)
+Author: Antigravity
+Name: ApertureFVFix
+
 Package: com.antigravity.liquidassbackboarddfix
 Version: 0.1.0
 Architecture: iphoneos-arm64e
