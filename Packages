@@ -94,6 +94,22 @@ Description: iOS 17 上 dylv.liquidass 的伴生修复插件：修复息屏显�
 Author: Aixb
 Name: LiquidAssFix
 
+Package: com.antigravity.liquidassfix
+Version: 1.4.0
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 108
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.antigravity.liquidassfix_1.4.0_iphoneos-arm64e.deb
+Size: 13742
+MD5sum: 2effc5d9451e86d9cd868eee4abd98b3
+SHA1: abcf0efa0f06029118b35d7a977184b6a9801704
+SHA256: 978230e19b1fdb55cb7cc7540a03930c47fa4a0eb4ac96e744a0c8dcdd6de58e
+Section: Tweaks
+Description: 适配 dylv.liquidass（含 0.1.2t+r2 新版）的 iOS 17 RootHide 修复插件：消除锁屏时钟因折射上方日期导致的底边/内孔漏光白斑，裁剪并柔化数字四周过亮的侧边高光描边，修复 AOD 息屏时钟延迟与闪烁，并补齐音量条首帧液态玻璃。
+Author: Aixb
+Name: LiquidAssFix
+
 Package: com.bazik1337.ios2627anims
 Version: 1.5.5-fix5
 Architecture: iphoneos-arm64e
