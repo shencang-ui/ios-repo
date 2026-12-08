@@ -46,6 +46,22 @@ Description: Liquid (Gl)ass 0.1.2t+r2 (RootHide arm64e) 临时伴侣补丁：修
 Author: Antigravity
 Name: LiquidAssBackboarddFix
 
+Package: com.antigravity.liquidassbackboarddfix
+Version: 0.1.1
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.antigravity.liquidassbackboarddfix_0.1.1_iphoneos-arm64e.deb
+Size: 2902
+MD5sum: e9564f9df43cc8a3a1d4f32b954501bb
+SHA1: 26724fe0de249f59f02d9355cd57ed478618e871
+SHA256: 4cc05fdf4c1fe707866b37aca5d69ae091c6aad2e277efcf3fc53b0c3b7a2373
+Section: Tweaks
+Description: Liquid (Gl)ass 0.1.2t+r2 (RootHide arm64e) 临时伴侣补丁：修复 backboardd 中因混淆字符串碰撞导致 QuartzCore __TEXT 段读取失败并弹出“Glass Isn't Rendering”的问题（不修改原插件本体，恢复真 GPU 液态玻璃折射）。注意事项：本包为临时修复，请直接安装原生 arm64e 主包（勿二次转换）并重启 backboardd 生效；待原作者发布正式修复版后，请及时卸载本插件。
+Author: Aixb
+Name: LiquidAssBackboarddFix
+
 Package: com.antigravity.liquidassfix
 Version: 1.3.2
 Architecture: iphoneos-arm64e
