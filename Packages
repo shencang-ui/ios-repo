@@ -154,6 +154,26 @@ Author: bazik1337 (@bazik1337)
 Icon: https://repo.ba31k.com/CydiaIcon.png
 Name: iOS 27 Animations
 
+Package: com.bazik1337.ios2627anims
+Version: 1.5.5-fix8
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 320
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios27animsreborn, com.bazik.codexgenie27, com.bazik.genie27
+Replaces: com.bazik.codexgenie27
+Filename: debs/com.bazik1337.ios2627anims_1.5.5-fix8_iphoneos-arm64e.deb
+Size: 58774
+MD5sum: fb34149c8806b4e8f373d825f6d16c31
+SHA1: f77573a2fdd72cf767ea558fe812c6c43e41f3ad
+SHA256: c16ba2180a7b94b684e891ec53fe9cbfcfef550da2f1f57c98bfd10d4d1c6b0b
+Section: Tweaks
+Homepage: https://t.me/ba31k_tweaks
+Description: iOS 27 风格应用打开/关闭神奇效果（Genie）动画与通知中心图标飞入动画（基于 bazik1337 开源版本适配与本地修复）。
+Author: Aixb
+Icon: https://repo.ba31k.com/CydiaIcon.png
+Name: iOS 27 Animations
+
 Package: com.bazik1337.ios27animsreborn
 Version: 1.0.0~beta2+pineapple4
 Architecture: iphoneos-arm64e
