@@ -195,3 +195,24 @@ Icon: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/icon.png
 Name: iOS 27 Animations Reborn
 Sileodepiction: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/depiction.json
 
+Package: com.bazik1337.ios27animsreborn
+Version: 1.0.0~beta2+pineapple5
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 332
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/com.bazik1337.ios27animsreborn_1.0.0~beta2+pineapple5_iphoneos-arm64e.deb
+Size: 60742
+MD5sum: f959d4055ffecb8a7ce2c296dfc07c40
+SHA1: b3983e650fc61867332e762e9114cf3fa25deffb
+SHA256: 736f62a72d0783e445bc2995ffadf0356234814777f9f7b1276e8e0bd2b00a16
+Section: Tweaks
+Homepage: https://t.me/ba31k_tweaks
+Description: iOS 27 动画重构测试版：应用神奇效果过渡、小组件动画与通知中心图标飞入动画（基于 bazik1337 开源版本适配与本地修复）。
+Author: Aixb
+Depiction: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/
+Icon: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/icon.png
+Name: iOS 27 Animations Reborn
+Sileodepiction: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/depiction.json
+
