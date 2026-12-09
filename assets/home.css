@@ -1,0 +1,241 @@
+:root {
+  color-scheme: light dark;
+  --background: #f8f5ec;
+  --surface: #fdfbf6;
+  --text: #18372f;
+  --muted: #495e54;
+  --accent: #276650;
+  --line: #cbd4c8;
+  --button: #1e5948;
+  --button-hover: #164335;
+  --button-text: #fffdf6;
+  --soft: #e9f0e7;
+  --soft-hover: #dceade;
+  --focus: #246f55;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #12221d;
+    --surface: #1a2e26;
+    --text: #f1f3e8;
+    --muted: #b6cabd;
+    --accent: #a6d3b5;
+    --line: #455e52;
+    --button: #afe0c1;
+    --button-hover: #c7ebd2;
+    --button-text: #122f24;
+    --soft: #2a4538;
+    --soft-hover: #355545;
+    --focus: #b7e5c8;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 1rem/1.6 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.page {
+  width: min(100% - clamp(2rem, 8vw, 7rem), 76rem);
+  min-height: 100vh;
+  min-height: 100svh;
+  margin-inline: auto;
+  display: grid;
+  align-content: center;
+  padding-block: 3rem 2rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  align-items: center;
+  gap: clamp(2rem, 5.5vw, 5.25rem);
+}
+
+.category {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 0.65rem;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 650;
+  letter-spacing: 0.09em;
+}
+
+.category::before {
+  content: "";
+  width: 1.625rem;
+  height: 1px;
+  background: currentColor;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.75rem, 5.4vw, 4.75rem);
+  line-height: 1.14;
+}
+
+.instructions {
+  max-width: 24rem;
+  margin: 1rem 0 1.4rem;
+  color: var(--muted);
+}
+
+.add-link {
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 3.5rem;
+  min-width: 13rem;
+  padding: 0.75rem 1.125rem;
+  border-radius: 0.875rem;
+  background: var(--button);
+  color: var(--button-text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.add-link:hover {
+  background: var(--button-hover);
+}
+
+.source-card {
+  margin-top: 1.75rem;
+  padding: 0.875rem 1rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+}
+
+.source-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+.copy-button {
+  min-height: 2.75rem;
+  padding-inline: 0.875rem;
+  border: 0;
+  border-radius: 0.625rem;
+  background: var(--soft);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.copy-button:hover {
+  background: var(--soft-hover);
+}
+
+.source-url {
+  margin: 0.5rem 0 0;
+  color: var(--text);
+  font: 0.875rem/1.55 ui-monospace, SFMono-Regular, Consolas, monospace;
+  overflow-wrap: anywhere;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.copy-status {
+  margin: 0.375rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.24;
+  object-fit: cover;
+  object-position: 68% 50%;
+  border-radius: 1.5rem;
+  background: var(--soft);
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin-top: 1.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.875rem;
+}
+
+.footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 2.75rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
+}
+
+@media (max-width: 56rem) {
+  h1 {
+    font-size: clamp(2.5rem, 5.2vw, 4rem);
+  }
+}
+
+@media (max-width: 46rem) {
+  .page {
+    max-width: 35rem;
+    align-content: start;
+    padding-block: 2rem 1rem;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .add-link {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .source-card {
+    margin-top: 1.125rem;
+  }
+
+  .hero-image {
+    aspect-ratio: 1.55;
+    object-position: 68% 49%;
+    border-radius: 1rem;
+  }
+
+  .footer {
+    margin-top: 1.25rem;
+  }
+}
