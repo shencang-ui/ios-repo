@@ -166,9 +166,9 @@ h2 {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1.24;
+  aspect-ratio: 1.18;
   object-fit: cover;
-  object-position: 68% 50%;
+  object-position: center 48%;
   border-radius: 1.5rem;
   background: var(--soft);
 }
@@ -230,8 +230,7 @@ h2 {
   }
 
   .hero-image {
-    aspect-ratio: 1.55;
-    object-position: 68% 49%;
+    aspect-ratio: 1.2;
     border-radius: 1rem;
   }
 
