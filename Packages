@@ -126,6 +126,22 @@ Description: 适配 dylv.liquidass（含 0.1.2t+r2 新版）的 iOS 17 RootHide 
 Author: Aixb
 Name: LiquidAssFix
 
+Package: com.antigravity.liquidassfix
+Version: 1.4.2
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 128
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.antigravity.liquidassfix_1.4.2_iphoneos-arm64e.deb
+Size: 24530
+MD5sum: a6b6d9757f5ae2496aff0ceded19fd04
+SHA1: a3dabf2d278e64cd926865d85b982b1ef9b7c961
+SHA256: 125e67608d8a6eb5cc209a71c96541d083ef1abcf925bd65edc4166fedd63b1f
+Section: Tweaks
+Description: 适配 dylv.liquidass（含 0.1.2t+r2 新版）的 iOS 17 RootHide 修复与质感增强插件：消除锁屏时钟折射上方日期导致的漏光白斑与外溢白边，叠加类原生 iOS 26 方向性纯白内菲涅尔高光边与上沿微暗折射对比边并配平通透磨砂主体（浅色壁纸不泛死白、深色区域通透立体），息屏与亮屏切换同步平滑过渡消除闪屏，修复 AOD 息屏延迟与擦除，同时补齐音量条首帧液态玻璃。搭配建议：在 LiquidAss 时钟设置中将模糊调至 2.5～3.5、边框宽度 10～11、折射 1.55～1.75、色调保持透明，观感更贴近原生 iOS 26。
+Author: Aixb
+Name: LiquidAssFix
+
 Package: com.bazik1337.ios2627anims
 Version: 1.5.5-fix5
 Architecture: iphoneos-arm64e
