@@ -11,6 +11,7 @@
 | `debs/` | 第一层存放成品 `.deb`，随发布快照提交 |
 | `Packages`、`Packages.gz` | 包元数据、相对下载路径、大小和校验和 |
 | `Release` | 源元数据，以及两个索引文件的大小和校验和 |
+| `section-overrides.tsv` | 按 `Package` 维护的中文分类表 |
 | `CydiaIcon.png` | 源图标，512×512 PNG |
 | `sileo-featured.json` | Sileo 精选列表，初始值为 `[]` |
 | `icons/` | 精选条目等页面内容使用的图标 |
@@ -32,6 +33,8 @@
 ## 索引与发布
 
 空源是合法状态，0 个包时也会生成空索引，`Release` 会列出源支持的全部架构。
+
+在 `section-overrides.tsv` 中，每行用 TAB 分隔包内的 `Package` 和中文分类。同一标识的所有版本共享一条记录，包标识使用 `dpkg-deb -f <文件.deb>` 完整输出中的原始大小写。分类为系统级插件、应用级插件、微信插件、去广告、主题美化、应用与工具。微信专用包归微信插件，其他以广告清理为主的包归去广告。根据包的说明、注入范围和文件结构判断主要用途。构建索引时只覆盖 `Section`，校验会拒绝未分类或重复分类的包。
 
 `scripts/make-index.sh` 用 `dpkg-scanpackages --multiversion` 从 `debs/` 生成 `Packages`，保留目录中的各个包版本。随后用 `gzip -n` 生成 `Packages.gz`，用 `apt-ftparchive release` 生成 `Release`。源元数据包含 `Components: main` 和 `Description`。使用 `scripts/make-index.sh --check` 可重新计算并核对现有索引。参见 [dpkg-scanpackages 手册](https://manpages.debian.org/stable/dpkg-dev/dpkg-scanpackages.1.en.html)和 [apt-ftparchive 手册](https://manpages.debian.org/stable/apt-utils/apt-ftparchive.1.en.html)。
 

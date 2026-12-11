@@ -21,4 +21,6 @@ sudo apt install dpkg dpkg-dev apt-utils gzip util-linux
 | `./scripts/make-index.sh --check` | 核对现有索引 |
 | `./scripts/release-check.sh` | 校验包元数据、版本、架构、归档和索引 |
 
+首次导入某个 `Package` 时，在 [section-overrides.tsv](section-overrides.tsv) 添加一行，以 TAB 分隔包标识和中文分类。同一包的各版本共享分类，软件源只覆盖索引中的 `Section`。
+
 提交本批成品包和对应索引，将它们部署到同一静态站点目录。客户端添加该目录的 HTTPS 地址。详细工程约定见 [AGENTS.md](AGENTS.md)。

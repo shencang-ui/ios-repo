@@ -40,11 +40,39 @@ for deb in "${packages[@]}"; do
     record_deb "$deb"
     ln -s -- "$PWD/$deb" "$work/$deb"
 done
-(cd -- "$work" && dpkg-scanpackages --multiversion debs > Packages) \
+
+# 将分类表转换成只覆盖 Section 的 dpkg-scanpackages 附加覆盖文件。
+[[ -f section-overrides.tsv ]] || fail '缺少 section-overrides.tsv。'
+declare -A section_by_package=()
+line_number=0
+while IFS= read -r line || [[ -n $line ]]; do
+    ((++line_number))
+    [[ -n $line && $line != \#* ]] || continue
+    package=${line%%$'\t'*}
+    section=${line#*$'\t'}
+    [[ $line == *$'\t'* && $package =~ ^[[:alnum:]][[:alnum:].+-]+$ ]] \
+        || fail "section-overrides.tsv 第 $line_number 行必须以 TAB 分隔 Package 和 Section。"
+    case "$section" in
+        系统级插件|应用级插件|微信插件|去广告|主题美化|应用与工具) ;;
+        *) fail "section-overrides.tsv 第 $line_number 行的分类不受支持：$section" ;;
+    esac
+    [[ -z ${section_by_package[$package]+set} ]] || fail "$package 的分类重复。"
+    section_by_package[$package]=$section
+    printf '%s Section %s\n' "$package" "$section"
+done < section-overrides.tsv > "$work/section-overrides"
+
+(cd -- "$work" && dpkg-scanpackages --multiversion --extra-override section-overrides debs > Packages) \
     || fail '生成 Packages 失败。'
 entries=$(awk '/^Filename: / { count++ } END { print count + 0 }' "$work/Packages")
 [[ $entries -eq ${#packages[@]} ]] \
     || fail "Packages 包含 $entries 个条目，debs/ 中有 ${#packages[@]} 个 .deb。"
+
+# 扫描器保留 control 中的大小写，dpkg-deb 单字段查询使用小写标识。
+awk '/^Package: / { print $2 }' "$work/Packages" > "$work/package-ids"
+while IFS= read -r package; do
+    [[ -n ${section_by_package[$package]+set} ]] \
+        || fail "section-overrides.tsv 缺少 $package 的分类。"
+done < "$work/package-ids"
 
 if [[ ${#packages[@]} -eq 0 ]]; then
     architectures='iphoneos-arm iphoneos-arm64 iphoneos-arm64e all'
@@ -65,7 +93,7 @@ if "$check"; then
     for file in Packages Packages.gz Release; do
         [[ -f "$file" ]] || fail "缺少 $file，请运行 scripts/make-index.sh。"
     done
-    cmp -s -- Packages "$work/Packages" || fail 'Packages 与 debs/ 不一致，请重新生成索引。'
+    cmp -s -- Packages "$work/Packages" || fail 'Packages 与 debs/ 或分类表不一致，请重新生成索引。'
     cp -- Packages.gz "$work/Packages.gz"
     gzip -dc -- "$work/Packages.gz" | cmp -s -- "$work/Packages" - \
         || fail 'Packages.gz 无法解压或解压内容与 Packages 不一致。'
@@ -81,7 +109,7 @@ fi
 
 if "$check"; then
     cmp -s -- Release "$work/Release.new" || fail 'Release 的元数据、索引大小或校验和不一致。'
-    printf '索引与 debs/ 一致。\n'
+    printf '索引与 debs/ 和分类表一致。\n'
 else
     for file in Packages Packages.gz Release; do
         [[ ! -d "$file" ]] || fail "索引目标路径是目录：$file"
