@@ -1,20 +1,20 @@
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Architectures: iphoneos-arm64e
 Codename: stable
 Components: main
-Date: Fri, 11 Dec 2026 15:59:33 +0000
+Date: Fri, 11 Dec 2026 17:10:51 +0000
 Description: 面向 Cydia 和 Sileo 的 iOS 软件源
 Label: 深藏自用源
 Origin: 深藏自用源
 Suite: stable
 MD5Sum:
- 95c98fc612cfb6f463da71e31f05afc2            55431 Packages
- 95c09fd85c9e33df9d5d95148d39c572            20098 Packages.gz
+ 81237e081d78d4e3207efc62e3b693eb            55321 Packages
+ a911582d6eb7c2f58c2c425d0847231a            19999 Packages.gz
 SHA1:
- 24a64caec4d32080fbf730c707d7651bcca0e638            55431 Packages
- 420a625ed3679b49fd8bddab09375f3da64ebfce            20098 Packages.gz
+ 37bd1ec59944e663e883016f13a6b5b1be1ea6fc            55321 Packages
+ a91050b40c01e91cb77af024d3be967b128541b4            19999 Packages.gz
 SHA256:
- d85727ff7998a8cca604eb00124d76b1f9e51b5ac971ed6907e50abc586b04d6            55431 Packages
- 705133d7d2c9f554188db03536b8ba09512e36727048bb3a7317519342a63937            20098 Packages.gz
+ e7fe8597409c23655fe935db6011d92e533af346b939dc74bae2c33aea557914            55321 Packages
+ 42b97747afaae4c52a3aada659a669aba4d2a09125ae857c229514b138d4676c            19999 Packages.gz
 SHA512:
- 77bc9a94e624bbfb1ebb91b803fd9803c8643ee4f2ecaafe467556f3de027f58957eeabb658980bcd86a6d1a894d7e34a690a069560b8c4a378fec9edbd99df0            55431 Packages
- dd3cc24ae5828bddcb052f3048bf53982e8e811481fba9004bfece6d5613c595b9b1ebcdcfd3ce20b5bcb1fffa4dc50ac9c63e7c20b0e69b0db71f77d26ba07f            20098 Packages.gz
+ 802d49291244eb3142ee724821ac35d982eb4bd3f9d14e8545de1e7d3d898a95db1930cf652e93500d374f8900add4d9999a429ddf07d7aedce41bac7f0bfd07            55321 Packages
+ 2b5e0b5b2c643ac1782ee116b49e38fec501d08d4a3e453aaa03de1ce8b010a63644a9e49d22412af792b9aab68c5b34ffbc2c71c261cc503e2a2f2025daf6bb            19999 Packages.gz
