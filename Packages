@@ -1,3 +1,20 @@
+Package: com.aixb.clockdedupe
+Version: 1.1.4
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 124
+Depends: firmware (>= 17.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000), dylv.liquidass (= 0.1.2t+r2)
+Conflicts: com.jaysuen.artmotion
+Filename: debs/com.aixb.clockdedupe_1.1.4_iphoneos-arm64e.deb
+Size: 20436
+MD5sum: dc8607c72bf93d664e7d69633d564426
+SHA1: ee3397db4f4b647b771e6b0083d313251353ed4b
+SHA256: 1275add4724e0fb6bf047aa175e06a57057fdf276b7202a926f731e63c07488a
+Section: Tweaks
+Description: 让 Liquid (Gl)ass 的锁屏音乐封面全程铺满屏幕，保持玻璃时钟缩放连贯，并优化紧凑态时钟的字宽和垂直位置。
+Author: Aixb
+Name: 锁屏封面与时钟联动
+
 Package: com.antigravity.aperturefvfix
 Version: 1.0.0
 Architecture: iphoneos-arm64e
