@@ -125,6 +125,23 @@ Description: 让 Liquid (Gl)ass 的锁屏音乐封面全程铺满屏幕，保持
 Author: Aixb
 Name: 锁屏封面与时钟联动
 
+Package: com.aixb.clockdedupe
+Version: 1.1.9
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 140
+Depends: firmware (>= 17.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000), dylv.liquidass (= 0.1.2t+r2)
+Conflicts: com.jaysuen.artmotion
+Filename: debs/com.aixb.clockdedupe_1.1.9_iphoneos-arm64e.deb
+Size: 25088
+MD5sum: 8f529cf5d4dd007ae9a5ce8ecc337d68
+SHA1: f8a0f829f57af3cbcca0fd04ccc4121d44474d2b
+SHA256: 9d89125c1758a50deeee91639e23a077f16a1b2b16d20284830ead09ccb8fbf4
+Section: 系统级插件
+Description: 锁屏音乐封面全屏淡入淡出，玻璃时钟按实际字高平滑缩放，展开时折叠农历，收起时恢复完整日期。
+Author: Aixb
+Name: 锁屏封面与时钟联动
+
 Package: com.antigravity.aperturefvfix
 Version: 1.0.0
 Architecture: iphoneos-arm64e
