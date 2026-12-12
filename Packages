@@ -109,6 +109,23 @@ Name: 语音转文字免跳转
 Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/Yuyin/js.json
 
 Package: com.aixb.clockdedupe
+Version: 1.1.10
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 140
+Depends: firmware (>= 17.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000), dylv.liquidass (>= 0.1.2t+r2)
+Conflicts: com.jaysuen.artmotion
+Filename: debs/com.aixb.clockdedupe_1.1.10_iphoneos-arm64e.deb
+Size: 25078
+MD5sum: 43d1b63c35f8e23c9d21c230f9a062f0
+SHA1: 68aaf2c870d496c291762ab94518a3a166d796c8
+SHA256: 936366ece1d62c6632ec636d7f6c1265b7c01ff39e50c4e7fbdd207b21954a2e
+Section: 系统级插件
+Description: 锁屏音乐封面全屏淡入淡出，玻璃时钟按实际字高平滑缩放，展开时折叠农历，收起时恢复完整日期。
+Author: Aixb
+Name: 锁屏封面与时钟联动
+
+Package: com.aixb.clockdedupe
 Version: 1.1.4
 Architecture: iphoneos-arm64e
 Maintainer: Aixb
