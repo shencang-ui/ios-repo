@@ -1094,6 +1094,25 @@ Author: dylv
 Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
 Name: Liquid (Gl)ass
 
+Package: dylv.liquidass
+Version: 1:0.1.2t+r2-1
+Architecture: iphoneos-arm64e
+Maintainer: dylv
+Installed-Size: 11408
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (<< 26.0), preferenceloader, com.opa334.libsandy (>= 1.1.6)
+Conflicts: dylv.blurless, com.ngkhoi.liquidass27, iya.banana.liquidglass27
+Replaces: dylv.blurless, com.ngkhoi.liquidass27, iya.banana.liquidglass27
+Filename: debs/dylv.liquidass_1_0.1.2t+r2-1_iphoneos-arm64e.deb
+Size: 4268788
+MD5sum: 73566b2ac8fa98bd1d8b31800b2230e0
+SHA1: 2e6eb9cc4906b5ff0f2708dac4e6a74e8e8fccfa
+SHA256: 4df060b7fd7f1c429ec186b9403381bc251bab8f98da687fae67cb59e7067119
+Section: 系统级插件
+Description: 【转载｜RootHide 隐根版】本插件原作者为 dylv，版权与原创成果归原作者所有，本源仅对上游最新 0.1.2t+r2 隐根构建进行搬运转载并维护版本号（防第三方二改源高版本误报覆盖），方便隐根设备安装体验；如原作者要求或涉及版权问题可随时联系下架。功能简介：仿 iOS 26 液态玻璃全局视觉美化插件，涵盖锁屏时钟、通知卡片、控制中心、导航栏、上下文菜单、键盘等液态玻璃折射质感；本版同步上游最新改动（修复上下文菜单栏与子菜单切换交互、重构高光覆盖层及搜索栏胶囊过渡玻璃）。更新日期：2026-12-13。建议在 iOS 17 隐根环境下按需搭配 LiquidAssFix 与 LiquidAssBackboarddFix 使用。
+Author: dylv
+Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
+Name: Liquid (Gl)ass
+
 Package: fanqiefn
 Version: 3.5.3
 Architecture: iphoneos-arm64e
