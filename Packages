@@ -1174,24 +1174,17 @@ Icon: https://huayuarc.github.io/icon/appstoretroller.png
 Name: AppBuyer
 
 Package: im.mjh.wctabbarglass.roothide
-Version: 1.0.3
+Version: 1.0.5
 Architecture: iphoneos-arm64e
 Maintainer: Junhong
-Installed-Size: 3308
-Depends: firmware (>= 15.0)
-Conflicts: com.mjh.wctabbarglass.roothide
-Replaces: com.mjh.wctabbarglass.roothide
-Provides: com.mjh.wctabbarglass.roothide
-Filename: debs/im.mjh.wctabbarglass.roothide_1.0.3_iphoneos-arm64e.deb
-Size: 1718530
-MD5sum: 93cb3d6dc2cba146243ed8f6e299ae50
-SHA1: add96e24c5fdd51c6966f132261fcfc0bb6759cc
-SHA256: cf7fffc0c6aec31db2de5210c8255abb676aeb493a29555bce40695cb2d7b45b
+Installed-Size: 392
+Filename: debs/im.mjh.wctabbarglass.roothide_1.0.5_iphoneos-arm64e.deb
+Size: 70504
+MD5sum: e540c7734039afba12336f921469edc1
+SHA1: 0895a01c3c4b6d16ad15cc88c19b07cd2f1fd3a1
+SHA256: af6e8f3263e60cc298e89b54930ec4c1ca3fa889c78d0fc392dfca9a8775d5df
 Section: 微信插件
-Description: 为微信启用原生液态玻璃底栏，iOS26+启用原生液态玻璃
- iOS26以下仿液态玻璃效果
- .
- 支持有根无根隐根巨魔自签
+Description: 为微信底栏添加玻璃质感，保留原有图标、角标和导航操作。
 Author: Junhong
 Name: 微信底栏玻璃 (Roothide)
 
