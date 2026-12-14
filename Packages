@@ -1196,15 +1196,15 @@ Author: Junhong
 Name: 微信底栏玻璃 (Roothide)
 
 Package: im.mjh.xianyuadblock
-Version: 3.3.0
+Version: 3.3.3
 Architecture: iphoneos-arm64e
 Maintainer: junhong
-Installed-Size: 2732
-Filename: debs/im.mjh.xianyuadblock_3.3.0_iphoneos-arm64e.deb
-Size: 916560
-MD5sum: 4dc9411d3df897eebd35f1eaaa5b3a0c
-SHA1: 0ed256c8ca676118586e949d4199a80e09e1d74f
-SHA256: f3d34135efd8e897f92a3d6d87510778cd12b8a0663fd2cdf3196142f656bd09
+Installed-Size: 2764
+Filename: debs/im.mjh.xianyuadblock_3.3.3_iphoneos-arm64e.deb
+Size: 927768
+MD5sum: 23479bcfd8a81266768859207e2d16de
+SHA1: b1e70c4cfc24e251a8362824c1299553338c798c
+SHA256: 807b49591b1c55030f1c43af530c4cd68f0d382a47df5927f6fee7420f3239f1
 Section: 应用级插件
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
