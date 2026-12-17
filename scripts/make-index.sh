@@ -63,6 +63,26 @@ done < section-overrides.tsv > "$work/section-overrides"
 
 (cd -- "$work" && dpkg-scanpackages --multiversion --extra-override section-overrides debs > Packages) \
     || fail '生成 Packages 失败。'
+# 仅在简介首行添加前缀，保留原包的多行描述及其他字段。
+awk -F '\t' '
+    FILENAME == ARGV[1] {
+        if (/^#/ || !length) next
+        if (NF != 2 || $1 !~ /^[[:alnum:]][[:alnum:].+-]+$/ || $2 ~ /^[[:space:]]*$/ || $1 in prefix) {
+            print "无效或重复的描述前缀，行号 " FNR > "/dev/stderr"
+            exit 1
+        }
+        prefix[$1] = $2
+        next
+    }
+    /^$/ { pkg = "" }
+    /^Package: / { pkg = substr($0, 10) }
+    /^Description: / && (pkg in prefix) {
+        print "Description: " prefix[pkg] " " substr($0, 14)
+        next
+    }
+    { print }
+' scripts/lib/description-prefixes.tsv "$work/Packages" > "$work/prefixed"
+mv -- "$work/prefixed" "$work/Packages"
 entries=$(awk '/^Filename: / { count++ } END { print count + 0 }' "$work/Packages")
 [[ $entries -eq ${#packages[@]} ]] \
     || fail "Packages 包含 $entries 个条目，debs/ 中有 ${#packages[@]} 个 .deb。"
