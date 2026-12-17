@@ -503,6 +503,26 @@ Icon: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/icon.png
 Name: iOS 27 Animations Reborn
 Sileodepiction: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/depiction.json
 
+Package: com.bvn.airaw-r2
+Version: 1.7.1k
+Architecture: iphoneos-arm64e
+Maintainer: Dcsyhi <dcsyhi1998@gmail.com>
+Installed-Size: 12029
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>=14.0), com.opa334.ccsupport
+Filename: debs/com.bvn.airaw-r2_1.7.1k_iphoneos-arm64e.deb
+Size: 8528204
+MD5sum: 5d358826578b18d4318cfcd2e93d5e95
+SHA1: 94f4ae76acfbc83d6852cb044a86f477c232276e
+SHA256: f0021efcfb397d884666ce278193402aa29b82a048b9df956c64f611c0d1084d
+Section: 系统级插件
+Description: 一款出色的 CarPlay 自定义插件。
+Author: Dcsyhi <dcsyhi1998@gmail.com>
+Depiction: https://bvnrepo999.github.io/infodeb/Html/Airaw.html
+Icon: https://bvnrepo999.github.io/icon/tinhchinh.png
+Name: Airaw VH(Roothide)
+Sileodepiction: https://bvnrepo999.github.io/sileodepictions/Airaw.json
+
 Package: com.bvn.niceios.rl
 Version: 1.0.0
 Architecture: iphoneos-arm64e
@@ -519,6 +539,46 @@ Description: 离线授权Nice插件(仅限NiceBarX状态栏、NiceAperture真灵
 Author: BVN
 Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
 Name: NiceiOS-Roothide
+
+Package: com.bvn.splitnative.r2
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: BVN
+Installed-Size: 442
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>=16.0), com.bvn.airaw-r2 (>=1.7.0)
+Replaces: jp.dcsyhi.airaw.splitnative
+Filename: debs/com.bvn.splitnative.r2_1.0_iphoneos-arm64e.deb
+Size: 30388
+MD5sum: fdad598ba1e7d9fd04db8fe995306412
+SHA1: 27bbd75b55f0a5a5445957efff70a63586931bae
+SHA256: bbd85659e7193ff55f6539de51d8a446eedb1ce5f920657388c7e09556a201bf
+Section: 系统级插件
+Description: 为原生 CarPlay 应用（地图、音乐等）提供分屏视图。需要 Airaw 及 iOS 16+，设置页面仅可从 Airaw 打开。
+Author: Dcsyhi <dcsyhi1998@gmail.com>
+Icon: https://bvnrepo999.github.io/icon/tinhchinh.png
+Name: Airaw Split View Native (Roothide)
+Sileodepiction: https://bvnrepo999.github.io/sileodepictions/AirawSplit.json
+
+Package: com.bvn.splitstandard.r2
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: BVN Repo
+Installed-Size: 408
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>=16.0), com.bvn.airaw-r2 (>=1.7.0)
+Replaces: jp.dcsyhi.airaw.splitstandard
+Filename: debs/com.bvn.splitstandard.r2_1.0_iphoneos-arm64e.deb
+Size: 21368
+MD5sum: 53273169cac2005da9e19a0fd44e7793
+SHA1: 84da36f5468e024cc26c46e171f86b0168c8a141
+SHA256: f128678dc5c9ef454d3b9f2fb914358c5eba74dfeb28a207a4c2690a685b969b
+Section: 系统级插件
+Description: 为非原生 CarPlay 应用（CarCast / CarBridge）提供分屏视图。需要 Airaw 及 iOS 16+，设置页面仅可从 Airaw 打开。
+Author: Dcsyhi <dcsyhi1998@gmail.com>
+Icon: https://bvnrepo999.github.io/icon/tinhchinh.png
+Name: Airaw Split View Standard (Roothide)
+Sileodepiction: https://bvnrepo999.github.io/sileodepictions/splitstandard.json
 
 Package: com.crctdd.cranedd
 Version: 0.0.1
