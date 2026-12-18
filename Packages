@@ -189,7 +189,7 @@ Size: 130662
 MD5sum: 88ac57e1c9d306a50387782e0c8619d6
 SHA1: 3d942d9dbe88aec89c020c2c930ac2d664cfa04e
 SHA256: ed23ca0d59ad3107ce8ca0cf667d78b4706b28a7aa4a26f629fe0f3a5b03031b
-Section: 系统级插件
+Section: 液态玻璃
 Description: 将 ControlCenter18 接入 LiquidAss 原生 ControlCenter 液态玻璃宿主与全屏背景样式，覆盖主背景、普通模块、滑块、Now Playing、展开/缩放及控件库材质，支持打开与有效翻页时的卡片回弹（RootHide / arm64e）
 Author: Aixb
 Name: LiquidAss ControlCenter18 Fix
@@ -237,7 +237,7 @@ Size: 2902
 MD5sum: 80a01f03e98eaaed37ede52fd796cd42
 SHA1: 7b0f2741cfa3b0ba03222507b0cf15b65d5efc6e
 SHA256: 5cdb63beaad3da5b20189503033516a7faa43da8f98ff6f7c47e7b1e0c700605
-Section: 系统级插件
+Section: 液态玻璃
 Description: Liquid (Gl)ass 0.1.2t+r2 (RootHide arm64e) 临时伴侣补丁：修复 backboardd 中因混淆字符串碰撞导致 QuartzCore __TEXT 段读取失败并弹出“Glass Isn't Rendering”的问题（不修改原插件本体，恢复真 GPU 液态玻璃折射）。注意事项：本包为临时修复，请直接安装原生 arm64e 主包（勿二次转换）并重启 backboardd 生效；待原作者发布正式修复版后，请及时卸载本插件。
 Author: Antigravity
 Name: LiquidAssBackboarddFix
@@ -253,7 +253,7 @@ Size: 2902
 MD5sum: e9564f9df43cc8a3a1d4f32b954501bb
 SHA1: 26724fe0de249f59f02d9355cd57ed478618e871
 SHA256: 4cc05fdf4c1fe707866b37aca5d69ae091c6aad2e277efcf3fc53b0c3b7a2373
-Section: 系统级插件
+Section: 液态玻璃
 Description: Liquid (Gl)ass 0.1.2t+r2 (RootHide arm64e) 临时伴侣补丁：修复 backboardd 中因混淆字符串碰撞导致 QuartzCore __TEXT 段读取失败并弹出“Glass Isn't Rendering”的问题（不修改原插件本体，恢复真 GPU 液态玻璃折射）。注意事项：本包为临时修复，请直接安装原生 arm64e 主包（勿二次转换）并重启 backboardd 生效；待原作者发布正式修复版后，请及时卸载本插件。
 Author: Aixb
 Name: LiquidAssBackboarddFix
@@ -269,7 +269,7 @@ Size: 10544
 MD5sum: 85680f673d6291af30459162a3c3d8d0
 SHA1: 50fd6b0197506025add31e1bc39212d5f2d843e2
 SHA256: 1c978e3dcda24094b88258b8a051118f66c909ddb2e3f1e557717cbfcb9dac9c
-Section: 系统级插件
+Section: 液态玻璃
 Description: Companion fix for dylv.liquidass on iOS 17 (AOD clock lag/flash fix, Frame-0 instant iOS 17 Volume HUD liquid glass bypassing 30pt width gate, subtle AOD clock brightness without white digit edges; zero-Block, zero-CFString, zero-Class arm64e PAC safe)
 Author: Antigravity
 Name: LiquidAssFix
@@ -285,7 +285,7 @@ Size: 10672
 MD5sum: ad15e6fc25a2371f66545df2e7135342
 SHA1: 4db2769395f060ecf121d7abc1ee7386a4acf925
 SHA256: 1e1580c08d861bab1e307b44a85c898bb2d74c9f88e729a1fd36376d554189d6
-Section: 系统级插件
+Section: 液态玻璃
 Description: iOS 17 上 dylv.liquidass 的伴生修复插件：修复息屏显示（AOD）时钟卡顿与闪烁，绕过 30pt 宽度门控实现 iOS 17 音量条首帧瞬时液态玻璃效果，柔和提升息屏时钟亮度且不产生数字白边（零 Block、零 CFString、零 Class，arm64e PAC 安全）。
 Author: Aixb
 Name: LiquidAssFix
@@ -301,7 +301,7 @@ Size: 13742
 MD5sum: 2effc5d9451e86d9cd868eee4abd98b3
 SHA1: abcf0efa0f06029118b35d7a977184b6a9801704
 SHA256: 978230e19b1fdb55cb7cc7540a03930c47fa4a0eb4ac96e744a0c8dcdd6de58e
-Section: 系统级插件
+Section: 液态玻璃
 Description: 适配 dylv.liquidass（含 0.1.2t+r2 新版）的 iOS 17 RootHide 修复插件：消除锁屏时钟因折射上方日期导致的底边/内孔漏光白斑，裁剪并柔化数字四周过亮的侧边高光描边，修复 AOD 息屏时钟延迟与闪烁，并补齐音量条首帧液态玻璃。
 Author: Aixb
 Name: LiquidAssFix
@@ -317,7 +317,7 @@ Size: 24448
 MD5sum: d311975317b146b0823d2dc5108bdd48
 SHA1: 972ea6bc8255c24d8d31960b6d74911f031df87d
 SHA256: f12de7e20e085cdd72b6a8e26a3475a257ac73694eb2d6368e2b6ccbccd84948
-Section: 系统级插件
+Section: 液态玻璃
 Description: 适配 dylv.liquidass（含 0.1.2t+r2 新版）的 iOS 17 RootHide 修复与质感增强插件：消除锁屏时钟折射上方日期导致的漏光白斑与外溢白边，叠加类原生 iOS 26 方向性纯白内菲涅尔高光边与上沿微暗折射对比边并配平通透磨砂主体（浅色壁纸不泛死白、深色区域通透立体），息屏与亮屏切换同步平滑过渡消除闪屏，修复 AOD 息屏延迟与擦除，同时补齐音量条首帧液态玻璃。搭配建议：在 LiquidAss 时钟设置中将模糊调至 2.5～3.5、边框宽度 10～11、折射 1.55～1.75、色调保持透明，观感更贴近原生 iOS 26。
 Author: Aixb
 Name: LiquidAssFix
@@ -333,7 +333,7 @@ Size: 85778
 MD5sum: 8f2c05b8173edafd92e557deae7b450f
 SHA1: 619e0f905f1d9c4f3fc9e57e45940f9fbaa919a9
 SHA256: f0f1899dc9dc047f826b4027779e387e626bc2642813a5e8c891cb77d8b3b7e7
-Section: 系统级插件
+Section: 液态玻璃
 Description: 适用于 iOS 17 RootHide 的 LiquidAss 补丁，优化锁屏时钟、通知和播放卡片的玻璃效果及动画。
 Author: Aixb
 Name: LiquidAssFix
@@ -349,7 +349,7 @@ Size: 24530
 MD5sum: a6b6d9757f5ae2496aff0ceded19fd04
 SHA1: a3dabf2d278e64cd926865d85b982b1ef9b7c961
 SHA256: 125e67608d8a6eb5cc209a71c96541d083ef1abcf925bd65edc4166fedd63b1f
-Section: 系统级插件
+Section: 液态玻璃
 Description: 适配 dylv.liquidass（含 0.1.2t+r2 新版）的 iOS 17 RootHide 修复与质感增强插件：消除锁屏时钟折射上方日期导致的漏光白斑与外溢白边，叠加类原生 iOS 26 方向性纯白内菲涅尔高光边与上沿微暗折射对比边并配平通透磨砂主体（浅色壁纸不泛死白、深色区域通透立体），息屏与亮屏切换同步平滑过渡消除闪屏，修复 AOD 息屏延迟与擦除，同时补齐音量条首帧液态玻璃。搭配建议：在 LiquidAss 时钟设置中将模糊调至 2.5～3.5、边框宽度 10～11、折射 1.55～1.75、色调保持透明，观感更贴近原生 iOS 26。
 Author: Aixb
 Name: LiquidAssFix
@@ -365,7 +365,7 @@ Size: 123992
 MD5sum: 84cc940e3b9d40607987aab96c9dcb9e
 SHA1: 596680ce413c2be0c3b6e119329274ca7c24e58b
 SHA256: 47b543d95c3b93f65f2858bd16ae1eee6d0ce9674ae25cfa7edca75e2803deed
-Section: 系统级插件
+Section: 液态玻璃
 Description: 适用于 iOS 17 RootHide 的 LiquidAss 补丁，优化锁屏时钟、通知、播放卡片及控制中心滑块展开与快速回收时的玻璃效果与圆角高光同步动画。
 Author: Aixb
 Name: LiquidAssFix
@@ -1316,7 +1316,7 @@ Size: 4231700
 MD5sum: 85fb737d25a4c1a69c931fd590b768cd
 SHA1: 3104d074722dc46678cb9dddce5c47b9be4fa264
 SHA256: 2f79ee2758132e71ad23cde6d10d6a8b5d9d5403cc64d9c755a95a8925a35bc6
-Section: 系统级插件
+Section: 液态玻璃
 Description: 【转载｜无根转隐根】本插件原作者为 dylv，版权与原创成果归原作者所有，本源仅对上游最新 0.1.2t+r2（2026-12-13）版本进行 RootHide 隐根环境转换与搬运转载，方便隐根设备安装体验；如原作者要求或涉及版权问题可随时联系下架。功能简介：仿 iOS 26 液态玻璃全局视觉美化插件，涵盖锁屏时钟、通知卡片、控制中心、导航栏、键盘等液态玻璃折射质感；本版同步上游最新改动（优化导航栏玻璃布局与防抖、移除键盘及 backboardd 冗余调试日志）。建议在 iOS 17 隐根环境下按需搭配 LiquidAssFix 与 LiquidAssBackboarddFix 使用。
 Author: dylv
 Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
@@ -1335,7 +1335,7 @@ Size: 4268788
 MD5sum: 73566b2ac8fa98bd1d8b31800b2230e0
 SHA1: 2e6eb9cc4906b5ff0f2708dac4e6a74e8e8fccfa
 SHA256: 4df060b7fd7f1c429ec186b9403381bc251bab8f98da687fae67cb59e7067119
-Section: 系统级插件
+Section: 液态玻璃
 Description: 【转载｜RootHide 隐根版】本插件原作者为 dylv，版权与原创成果归原作者所有，本源仅对上游最新 0.1.2t+r2 隐根构建进行搬运转载并维护版本号（防第三方二改源高版本误报覆盖），方便隐根设备安装体验；如原作者要求或涉及版权问题可随时联系下架。功能简介：仿 iOS 26 液态玻璃全局视觉美化插件，涵盖锁屏时钟、通知卡片、控制中心、导航栏、上下文菜单、键盘等液态玻璃折射质感；本版同步上游最新改动（修复上下文菜单栏与子菜单切换交互、重构高光覆盖层及搜索栏胶囊过渡玻璃）。更新日期：2026-12-13。建议在 iOS 17 隐根环境下按需搭配 LiquidAssFix 与 LiquidAssBackboarddFix 使用。
 Author: dylv
 Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png

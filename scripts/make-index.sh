@@ -53,7 +53,7 @@ while IFS= read -r line || [[ -n $line ]]; do
     [[ $line == *$'\t'* && $package =~ ^[[:alnum:]][[:alnum:].+-]+$ ]] \
         || fail "section-overrides.tsv 第 $line_number 行必须以 TAB 分隔 Package 和 Section。"
     case "$section" in
-        系统级插件|应用级插件|微信插件|去广告|主题美化|应用与工具) ;;
+        液态玻璃|系统级插件|应用级插件|微信插件|去广告|主题美化|应用与工具) ;;
         *) fail "section-overrides.tsv 第 $line_number 行的分类不受支持：$section" ;;
     esac
     [[ -z ${section_by_package[$package]+set} ]] || fail "$package 的分类重复。"
