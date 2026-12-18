@@ -354,6 +354,22 @@ Description: 适配 dylv.liquidass（含 0.1.2t+r2 新版）的 iOS 17 RootHide 
 Author: Aixb
 Name: LiquidAssFix
 
+Package: com.antigravity.liquidassfix
+Version: 1.4.21
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 376
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.antigravity.liquidassfix_1.4.21_iphoneos-arm64e.deb
+Size: 123992
+MD5sum: 84cc940e3b9d40607987aab96c9dcb9e
+SHA1: 596680ce413c2be0c3b6e119329274ca7c24e58b
+SHA256: 47b543d95c3b93f65f2858bd16ae1eee6d0ce9674ae25cfa7edca75e2803deed
+Section: 系统级插件
+Description: 适用于 iOS 17 RootHide 的 LiquidAss 补丁，优化锁屏时钟、通知、播放卡片及控制中心滑块展开与快速回收时的玻璃效果与圆角高光同步动画。
+Author: Aixb
+Name: LiquidAssFix
+
 Package: com.axs.floating-view
 Version: 1.6.0-6
 Architecture: iphoneos-arm64e
