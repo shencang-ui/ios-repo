@@ -24,7 +24,12 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y dpkg-dev apt-utils gzip util-linux
       - name: Generate and verify APT repository
-        run: bash scripts/update-repository.sh
+        # Some upstream DEBs ship mode-000 control files. Keep the runner UID
+        # and grant read access only for this build, without repacking them.
+        run: |
+          sudo setpriv --reuid="$(id -u)" --regid="$(id -g)" --init-groups \
+            --inh-caps=+dac_read_search --ambient-caps=+dac_read_search \
+            bash scripts/update-repository.sh
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
