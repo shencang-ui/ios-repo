@@ -178,6 +178,22 @@ Description: 锁屏音乐封面全屏淡入淡出，玻璃时钟按实际字高�
 Author: Aixb
 Name: 锁屏封面与时钟联动
 
+Package: com.aixb.liquidasscontrolcenterfix
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 404
+Depends: mobilesubstrate (>= 0.9.5000), dylv.liquidass (>= 0.1.2t+r2)
+Filename: debs/com.aixb.liquidasscontrolcenterfix_1.0.7_iphoneos-arm64e.deb
+Size: 130662
+MD5sum: 88ac57e1c9d306a50387782e0c8619d6
+SHA1: 3d942d9dbe88aec89c020c2c930ac2d664cfa04e
+SHA256: ed23ca0d59ad3107ce8ca0cf667d78b4706b28a7aa4a26f629fe0f3a5b03031b
+Section: 系统级插件
+Description: 将 ControlCenter18 接入 LiquidAss 原生 ControlCenter 液态玻璃宿主与全屏背景样式，覆盖主背景、普通模块、滑块、Now Playing、展开/缩放及控件库材质，支持打开与有效翻页时的卡片回弹（RootHide / arm64e）
+Author: Aixb
+Name: LiquidAss ControlCenter18 Fix
+
 Package: com.antigravity.aperturefvfix
 Version: 1.0.0
 Architecture: iphoneos-arm64e
