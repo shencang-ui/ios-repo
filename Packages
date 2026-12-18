@@ -1052,6 +1052,23 @@ Description: Syncs icon badge values when notifications are dismissed from the n
 Author: newwares
 Name: BadgeSync
 
+Package: com.nfb.tweak
+Version: 7.5.0-1+debug
+Architecture: iphoneos-arm64e
+Maintainer: NeoFreeBird
+Installed-Size: 14740
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: debs/com.nfb.tweak_7.5.0-1+debug_iphoneos-arm64e.deb
+Size: 4476784
+MD5sum: 1cbecbfbdecc2c3b6c7d17a9a3d2c5b6
+SHA1: 59cde5ab7e27aff088739471d2747c005d03956e
+SHA256: ee5e0a0eea844f1e8abde45667b1443370b5506fa02b4138a38f38f1b726c862
+Section: 应用级插件
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Author: NeoFreeBird
+Name: NeoFreeBird
+
 Package: com.niceios.aperture-roothide
 Version: 1.0.3.6-215
 Architecture: iphoneos-arm64e
