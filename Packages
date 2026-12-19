@@ -198,6 +198,22 @@ Author: Aixb
 Name: 锁屏封面与时钟联动
 
 Package: com.aixb.liquidasscontrolcenterfix
+Version: 1.0.15
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 420
+Depends: mobilesubstrate (>= 0.9.5000), dylv.liquidass (>= 0.1.2t+r2)
+Filename: debs/com.aixb.liquidasscontrolcenterfix_1.0.15_iphoneos-arm64e.deb
+Size: 140176
+MD5sum: ebc43126fb62b3cf0875e4c244d3e126
+SHA1: bd6621069345ad54c07e6db9f5963c52377d27dc
+SHA256: 6409468f24186dd7d35fc5877c1dff33a233158ed6f4c870e90acf3ef299be45
+Section: 液态玻璃
+Description: 将 ControlCenter18 接入 LiquidAss 原生 ControlCenter 液态玻璃宿主与全屏背景样式，覆盖主背景、普通模块、滑块、Now Playing、展开/缩放及控件库材质；支持有效翻页（含首次打开下滑）的丝滑液态弹性卡片回弹，纵拉横收错峰柔顺收敛、无抖动零反冲（RootHide / arm64e）
+Author: Aixb
+Name: LiquidAss ControlCenter18 Fix
+
+Package: com.aixb.liquidasscontrolcenterfix
 Version: 1.0.7
 Architecture: iphoneos-arm64e
 Maintainer: Aixb
