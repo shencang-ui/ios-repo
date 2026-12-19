@@ -1393,6 +1393,26 @@ Author: dylv
 Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
 Name: Liquid (Gl)ass
 
+Package: dylv.liquidass
+Version: 1:0.1.2t+r2-2
+Architecture: iphoneos-arm64e
+Maintainer: dylv
+Installed-Size: 11408
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (<< 26.0), preferenceloader, com.opa334.libsandy (>= 1.1.6)
+Conflicts: dylv.blurless, com.ngkhoi.liquidass27, iya.banana.liquidglass27
+Replaces: dylv.blurless, com.ngkhoi.liquidass27, iya.banana.liquidglass27
+Filename: debs/dylv.liquidass_1_0.1.2t+r2-2_iphoneos-arm64e.deb
+Size: 4269084
+MD5sum: 6b7ebda247fc83d3eeff9e280755fc4a
+SHA1: 5dde0a531c532a1f6f5869d9f5f781f24f842214
+SHA256: d89090ade8bd95014a9fd8082eaee4697d0708418e2845274daef5166f6eb4b6
+Section: 液态玻璃
+Description: 【转载｜RootHide 隐根版】本插件原作者为 dylv，版权与原创成果归原作者所有，如原作者要求或涉及版权问题可随时联系下架。功能简介：仿 iOS 26 液态玻璃全局视觉美化插件，涵盖锁屏时钟、通知卡片、控制中心、导航栏、上下文菜单、键盘等液态玻璃折射质感。更新日期：2026-12-19。本版同步上游最新 0.1.2t+r2 构建，开发者反馈已修复 backboardd 问题。本源已移除 LiquidAssBackboardd.dylib 的两条 /var/jb 搜索路径并重新签名。该版本只针对隐根（RootHide），无根（rootless）请去作者那里获取。作者 Discord 邀请链接：https://discord.gg/YWp5DVb4kC
+Author: dylv
+Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
+Name: Liquid (Gl)ass
+Sileodepiction: https://shencang-ui.github.io/ios-repo/depictions/dylv.liquidass/depiction.json
+
 Package: fanqiefn
 Version: 3.5.3
 Architecture: iphoneos-arm64e

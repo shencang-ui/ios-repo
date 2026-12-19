@@ -1,0 +1,46 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tintColor": "#4263D8",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "仅限 RootHide"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "该版本只针对隐根（RootHide），无根（rootless）请去作者那里获取。"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "加入原作者 dylv 的 Discord",
+          "action": "https://discord.gg/YWp5DVb4kC",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "液态玻璃效果"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "为锁屏时钟、通知卡片、控制中心、导航栏、上下文菜单和键盘添加仿 iOS 26 的玻璃折射效果。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2026-12-19 更新"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "本版同步上游 0.1.2t+r2 构建。开发者反馈已修复 backboardd 问题，本源尚未在真机上验证。\n\n本源移除了 LiquidAssBackboardd.dylib 中的两条 /var/jb 搜索路径，保留 RootHide 搜索路径并重新签名。\n\n本插件由 dylv 创作，版权归原作者所有。"
+        }
+      ]
+    }
+  ]
+}
