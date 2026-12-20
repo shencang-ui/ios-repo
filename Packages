@@ -36,6 +36,26 @@ Description: 基于 Triggr 1.5.0 汉化修改：给按键、手势和系统事�
 Author: 777qwq
 Name: Triggr CN
 
+Package: cn.777qwq.triggr
+Version: 5.9.1
+Architecture: iphoneos-arm64e
+Maintainer: 777qwq
+Installed-Size: 2417
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.johndie.triggr
+Replaces: com.johndie.triggr
+Provides: com.johndie.triggr
+Filename: debs/cn.777qwq.triggr_5.9.1_iphoneos-arm64e.deb
+Size: 466630
+MD5sum: b96fcbd1b62a77704c93de25dff37255
+SHA1: c671ebf15f07290d95aad26c6097b770182f3886
+SHA256: 9834e487c611e0cb50f1d7fac6572636f2ac483bb2ddfb3edf82d984bfc8d143
+Section: 系统级插件
+Description: 基于 Triggr 1.5.0 汉化修改：给按键、手势和系统事件指派动作。解决隐根下插件配置被检测的问题。
+ 更新日志：新增修复创建新手势 隐根还会被检测的问题
+Author: 777qwq
+Name: Triggr CN
+
 Package: com.0xkuj.safarixs
 Version: 1.9.9
 Architecture: iphoneos-arm64e
