@@ -1,0 +1,40 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tintColor": "#4263D8",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "LiquidAss ControlCenter18 Fix"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "作者 Aixb"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "将 LiquidAss 液态玻璃接入 ControlCenter18。方案 A 使用常驻 `scale=0.05` 的超轻量磨砂替代重型实时折射，配合浅色/暗色自适应高斯模糊与色彩矩阵，保持 120Hz 与零闪烁。音乐播放折叠态、展开态、封面占位和控件链均已豁免。\n\n架构：`iphoneos-arm64e`（RootHide）\n\n依赖：`dylv.liquidass`"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本 1.0.23",
+          "text": "2026-12-22"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 采用方案 A 常驻超轻量磨砂玻璃（`scale=0.05`、浅色/暗色自适应 `gaussianBlur` 与 `CAColorMatrix`），移除动画期动态切换，解决下拉与翻页卡顿、闪烁。\n- 完善 CC 严格归属判定，移除 detached 层放行并让批量扫描始终执行归属校验。\n- 完整豁免音乐播放卡片的折叠态、展开态、封面占位与控件链，修复封面透穿和卡片发黑。"
+        }
+      ]
+    }
+  ]
+}

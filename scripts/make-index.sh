@@ -83,6 +83,32 @@ awk -F '\t' '
     { print }
 ' scripts/lib/description-prefixes.tsv "$work/Packages" > "$work/prefixed"
 mv -- "$work/prefixed" "$work/Packages"
+
+# Optional Sileo native depictions are declared outside the .deb so the
+# published binary remains byte-for-byte identical to the audited artifact.
+depiction_overrides=depictions-overrides.tsv
+if [[ -f $depiction_overrides ]]; then
+    declare -A depiction_by_package=()
+    line_number=0
+    while IFS=$'\t' read -r package depiction_url extra || [[ -n $package ]]; do
+        ((++line_number))
+        [[ -z $extra && $package != \#* && -n $package ]] || continue
+        [[ $package =~ ^[[:alnum:]][[:alnum:].+-]+$ && $depiction_url =~ ^https:// ]] \
+            || fail "depictions-overrides.tsv line $line_number must contain Package and HTTPS URL separated by TAB"
+        [[ -z ${depiction_by_package[$package]+set} ]] \
+            || fail "duplicate depiction override for $package"
+        depiction_by_package[$package]=$depiction_url
+    done < "$depiction_overrides"
+    # Populate awk's URL map from the validated TSV and inject missing fields.
+    awk -F '\t' 'FNR == NR { if ($0 !~ /^#/ && NF == 2) url[$1] = $2; next }
+        /^Package: / { pkg = substr($0, 10); inserted = 0 }
+        /^Sileodepiction: / { inserted = 1 }
+        /^$/ { if (pkg in url && !inserted) print "Sileodepiction: " url[pkg]; print; pkg = ""; next }
+        { print }
+        END { if (pkg in url && !inserted) print "Sileodepiction: " url[pkg] }
+    ' "$depiction_overrides" "$work/Packages" > "$work/depicted"
+    mv -- "$work/depicted" "$work/Packages"
+fi
 entries=$(awk '/^Filename: / { count++ } END { print count + 0 }' "$work/Packages")
 [[ $entries -eq ${#packages[@]} ]] \
     || fail "Packages 包含 $entries 个条目，debs/ 中有 ${#packages[@]} 个 .deb。"
