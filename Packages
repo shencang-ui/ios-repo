@@ -252,6 +252,23 @@ Name: LiquidAss ControlCenter18 Fix
 Sileodepiction: https://shencang-ui.github.io/ios-repo/depictions/com.aixb.liquidasscontrolcenterfix/depiction.json
 
 Package: com.aixb.liquidasscontrolcenterfix
+Version: 1.0.24
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Installed-Size: 468
+Depends: mobilesubstrate (>= 0.9.5000), dylv.liquidass (>= 0.1.2t+r2)
+Filename: debs/com.aixb.liquidasscontrolcenterfix_1.0.24_iphoneos-arm64e.deb
+Size: 156188
+MD5sum: dd57baebf487963723c5096a2e4089c2
+SHA1: 52aecd041d9072534f8a97cbc580b090858ca1b4
+SHA256: d4f80cc49c2fca7818739e213c6014ed6eefad8d984a7d1821d64dfa92e9b2b5
+Section: 液态玻璃
+Description: ControlCenter18 接入 LiquidAss 液态玻璃外观，并将包含音乐播放卡片在内的全部控制中心卡片统一替换为对齐原生倍率（scale=0.05）、按窗口深浅色自适应且色调均衡一致的超轻量磨砂玻璃滤镜，保护专辑封面与展开态显示，全程恒定管线零闪烁、120Hz 丝滑流畅。
+Author: Aixb
+Name: LiquidAss ControlCenter18 Fix
+Sileodepiction: https://shencang-ui.github.io/ios-repo/depictions/com.aixb.liquidasscontrolcenterfix/depiction.json
+
+Package: com.aixb.liquidasscontrolcenterfix
 Version: 1.0.7
 Architecture: iphoneos-arm64e
 Maintainer: Aixb

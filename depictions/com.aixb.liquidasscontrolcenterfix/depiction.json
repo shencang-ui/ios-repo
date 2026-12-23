@@ -17,7 +17,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "将 LiquidAss 液态玻璃接入 ControlCenter18。方案 A 使用常驻 `scale=0.05` 的超轻量磨砂替代重型实时折射，配合浅色/暗色自适应高斯模糊与色彩矩阵，保持 120Hz 与零闪烁。音乐播放折叠态、展开态、封面占位和控件链均已豁免。\n\n架构：`iphoneos-arm64e`（RootHide）\n\n依赖：`dylv.liquidass`"
+          "markdown": "将 LiquidAss 液态玻璃接入 ControlCenter18。方案 A 使用常驻 `scale=0.05` 的超轻量磨砂替代重型实时折射，配合浅色/暗色自适应高斯模糊与色彩矩阵，保持 120Hz 与零闪烁。统一全部控制中心卡片的方案 A 烟熏暗玻璃色调并显式保护专辑封面子树，兼顾封面占位与真实封面正常显示。\n\n架构：`iphoneos-arm64e`（RootHide）\n\n依赖：`dylv.liquidass`"
         }
       ]
     },
@@ -25,6 +25,15 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本 1.0.24",
+          "text": "2026-12-23"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 统一暗黑模式下音乐播放卡片（`C18NowPlayingView`）与其余控制中心卡片的方案 A 烟熏暗玻璃色调（`scale=0.05`、`blur=18.0`、零色偏 `CAColorMatrix`），消除播放器灰亮突兀与旧版死黑断层。\\n- 显式保护专辑封面视图子树（`C18KEMRUArtworkView`），兼顾封面占位与真实封面正常显示。\\n- 改为基于控制中心窗口级深浅色基准并动态同步，修复音乐卡片强制暗色导致浅色模式色差问题。"
+        },
         {
           "class": "DepictionTableTextView",
           "title": "版本 1.0.23",
