@@ -1577,6 +1577,22 @@ Author: Aixb
 Icon: https://1103945342.github.io/Luros/icons/com.fluoxetine.luros.dev.tweak.png
 Name: Aixb
 
+Package: io.github.shencang-ui.lumoxcc
+Version: 0.1.6
+Architecture: iphoneos-arm64e
+Maintainer: Aixb
+Depends: firmware (>= 16.0), mobilesubstrate, com.opa334.ccsupport
+Filename: debs/io.github.shencang-ui.lumoxcc_0.1.6_iphoneos-arm64e.deb
+Size: 32480
+MD5sum: 5d4197c8024fbfec6b21745145a6ce36
+SHA1: af06ffc232f703239e6d2edc560e90955c50b084
+SHA256: b4d021348c927be194b6325d3e4652eab9744994dbc7914d46da1e338e1f5ba2
+Section: 系统级插件
+Description: 在控制中心直接开启或关闭灯塔（LumoX），无守护进程零轮询，支持按需连接自动恢复。
+Author: Aixb
+Icon: https://1103945342.github.io/Luros/icons/com.fluoxetine.luros.dev.tweak.png
+Name: 灯塔控制中心
+
 Package: io.github.shencang-ui.nextincc
 Version: 3.1.0
 Architecture: iphoneos-arm64e
